@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles/picotoolBuild"
+		},
+		{
+			"file" : "/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles/picotoolBuild.rule"
+		},
+		{
+			"file" : "/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles/picotoolBuild-complete.rule"
+		},
+		{
+			"file" : "/Users/omarhalasa/Pico/cap_worksheet2/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule"
+		},
+		{
+			"file" : "/Users/omarhalasa/Pico/cap_worksheet2/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule"
+		},
+		{
+			"file" : "/Users/omarhalasa/Pico/cap_worksheet2/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule"
+		},
+		{
+			"file" : "/Users/omarhalasa/Pico/cap_worksheet2/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule"
+		},
+		{
+			"file" : "/Users/omarhalasa/Pico/cap_worksheet2/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule"
+		},
+		{
+			"file" : "/Users/omarhalasa/Pico/cap_worksheet2/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule"
+		},
+		{
+			"file" : "/Users/omarhalasa/Pico/cap_worksheet2/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule"
+		},
+		{
+			"file" : "/Users/omarhalasa/Pico/cap_worksheet2/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"picotoolBuild"
+		],
+		"name" : "picotoolBuild"
+	}
+}

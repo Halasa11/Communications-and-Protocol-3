@@ -1,0 +1,5 @@
+/Users/omarhalasa/Pico/cap_worksheet2/build/_deps/picotool/picotool
+/Users/omarhalasa/Pico/cap_worksheet2/build/_deps/picotool/picotoolTargets.cmake
+/Users/omarhalasa/Pico/cap_worksheet2/build/_deps/picotool/picotoolTargets-release.cmake
+/Users/omarhalasa/Pico/cap_worksheet2/build/_deps/picotool/picotoolConfig.cmake
+/Users/omarhalasa/Pico/cap_worksheet2/build/_deps/picotool/picotoolConfigVersion.cmake
