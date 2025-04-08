@@ -1938,6 +1938,30 @@ Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/cap_worksheet2.dir/build.make CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.s
 .PHONY : Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.s
 
+main.o: main.c.o
+.PHONY : main.o
+
+# target to build an object file
+main.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cap_worksheet2.dir/build.make CMakeFiles/cap_worksheet2.dir/main.c.o
+.PHONY : main.c.o
+
+main.i: main.c.i
+.PHONY : main.i
+
+# target to preprocess a source file
+main.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cap_worksheet2.dir/build.make CMakeFiles/cap_worksheet2.dir/main.c.i
+.PHONY : main.c.i
+
+main.s: main.c.s
+.PHONY : main.s
+
+# target to generate assembly for a file
+main.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cap_worksheet2.dir/build.make CMakeFiles/cap_worksheet2.dir/main.c.s
+.PHONY : main.c.s
+
 protocol.o: protocol.c.o
 .PHONY : protocol.o
 
@@ -2194,6 +2218,9 @@ help:
 	@echo "... Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.o"
 	@echo "... Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.i"
 	@echo "... Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.s"
+	@echo "... main.o"
+	@echo "... main.i"
+	@echo "... main.s"
 	@echo "... protocol.o"
 	@echo "... protocol.i"
 	@echo "... protocol.s"

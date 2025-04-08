@@ -86,10 +86,24 @@ CMakeFiles/cap_worksheet2.dir/protocol.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/cap_worksheet2.dir/protocol.c.s"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/omarhalasa/Pico/cap_worksheet2/protocol.c -o CMakeFiles/cap_worksheet2.dir/protocol.c.s
 
+CMakeFiles/cap_worksheet2.dir/main.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
+CMakeFiles/cap_worksheet2.dir/main.c.o: /Users/omarhalasa/Pico/cap_worksheet2/main.c
+CMakeFiles/cap_worksheet2.dir/main.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/cap_worksheet2.dir/main.c.o"
+	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/main.c.o -MF CMakeFiles/cap_worksheet2.dir/main.c.o.d -o CMakeFiles/cap_worksheet2.dir/main.c.o -c /Users/omarhalasa/Pico/cap_worksheet2/main.c
+
+CMakeFiles/cap_worksheet2.dir/main.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/cap_worksheet2.dir/main.c.i"
+	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/omarhalasa/Pico/cap_worksheet2/main.c > CMakeFiles/cap_worksheet2.dir/main.c.i
+
+CMakeFiles/cap_worksheet2.dir/main.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/cap_worksheet2.dir/main.c.s"
+	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/omarhalasa/Pico/cap_worksheet2/main.c -o CMakeFiles/cap_worksheet2.dir/main.c.s
+
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.i: cmake_force
@@ -103,7 +117,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.i: cmake_force
@@ -117,7 +131,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2040/pico_platform/platform.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2040/pico_platform/platform.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2040/pico_platform/platform.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2040/pico_platform/platform.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2040/pico_platform/platform.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2040/pico_platform/platform.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2040/pico_platform/platform.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2040/pico_platform/platform.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2040/pico_platform/platform.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2040/pico_platform/platform.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2040/pico_platform/platform.c.i: cmake_force
@@ -131,7 +145,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2040/pico_pla
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.i: cmake_force
@@ -145,7 +159,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/hardware_claim/claim.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/hardware_claim/claim.c.o: /Users/omarhalasa/Pico/pico-sdk/src/common/hardware_claim/claim.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/hardware_claim/claim.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/hardware_claim/claim.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/hardware_claim/claim.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/hardware_claim/claim.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/hardware_claim/claim.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/hardware_claim/claim.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/common/hardware_claim/claim.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/hardware_claim/claim.c.i: cmake_force
@@ -159,7 +173,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/hardware
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync/sync.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync/sync.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.i: cmake_force
@@ -173,7 +187,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.i: cmake_force
@@ -187,7 +201,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.i: cmake_force
@@ -200,7 +214,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o   -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.i: cmake_force
@@ -214,7 +228,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/sem.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/sem.c.o: /Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/sem.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/sem.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/sem.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/sem.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/sem.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/sem.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/sem.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/sem.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/sem.c.i: cmake_force
@@ -228,7 +242,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_syn
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/lock_core.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/lock_core.c.o: /Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/lock_core.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/lock_core.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/lock_core.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/lock_core.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/lock_core.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/lock_core.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/lock_core.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/lock_core.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/lock_core.c.i: cmake_force
@@ -242,7 +256,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_syn
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/mutex.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/mutex.c.o: /Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/mutex.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/mutex.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/mutex.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/mutex.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/mutex.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/mutex.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/mutex.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/mutex.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/mutex.c.i: cmake_force
@@ -256,7 +270,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_syn
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/critical_section.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/critical_section.c.o: /Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/critical_section.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/critical_section.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/critical_section.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/critical_section.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/critical_section.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/critical_section.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/critical_section.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/critical_section.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_sync/critical_section.c.i: cmake_force
@@ -270,7 +284,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_syn
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/time.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/time.c.o: /Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/time.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/time.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/time.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/time.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/time.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/time.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/time.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/time.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/time.c.i: cmake_force
@@ -284,7 +298,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_tim
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/timeout_helper.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/timeout_helper.c.o: /Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/timeout_helper.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/timeout_helper.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/timeout_helper.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/timeout_helper.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/timeout_helper.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/timeout_helper.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/timeout_helper.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/timeout_helper.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_time/timeout_helper.c.i: cmake_force
@@ -298,7 +312,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_tim
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_timer/timer.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_timer/timer.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.i: cmake_force
@@ -312,7 +326,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/datetime.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/datetime.c.o: /Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/datetime.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/datetime.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/datetime.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/datetime.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/datetime.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/datetime.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/datetime.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/datetime.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/datetime.c.i: cmake_force
@@ -326,7 +340,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_uti
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/pheap.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/pheap.c.o: /Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/pheap.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/pheap.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/pheap.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/pheap.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/pheap.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/pheap.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/pheap.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/pheap.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/pheap.c.i: cmake_force
@@ -340,7 +354,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_uti
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/queue.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/queue.c.o: /Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/queue.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/queue.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/queue.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/queue.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/queue.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/queue.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/queue.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/queue.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_util/queue.c.i: cmake_force
@@ -354,7 +368,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/common/pico_uti
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_uart/uart.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_uart/uart.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.i: cmake_force
@@ -368,7 +382,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.i: cmake_force
@@ -382,7 +396,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_pll/pll.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_pll/pll.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.i: cmake_force
@@ -396,7 +410,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.i: cmake_force
@@ -410,7 +424,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.i: cmake_force
@@ -424,7 +438,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.i: cmake_force
@@ -438,7 +452,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.i: cmake_force
@@ -452,7 +466,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.i: cmake_force
@@ -466,7 +480,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.i: cmake_force
@@ -480,7 +494,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_flash/flash.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_flash/flash.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_flash/flash.c.i: cmake_force
@@ -494,7 +508,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.i: cmake_force
@@ -507,7 +521,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_divider/divider.S.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_divider/divider.S.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_divider/divider.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_divider/divider.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_divider/divider.S.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_divider/divider.S.o   -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_divider/divider.S
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_divider/divider.S.i: cmake_force
@@ -521,7 +535,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.i: cmake_force
@@ -535,7 +549,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.i: cmake_force
@@ -549,7 +563,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.i: cmake_force
@@ -563,7 +577,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.i: cmake_force
@@ -576,7 +590,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o   -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.i: cmake_force
@@ -589,7 +603,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o   -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.i: cmake_force
@@ -602,7 +616,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o   -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.i: cmake_force
@@ -616,7 +630,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i: cmake_force
@@ -630,7 +644,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_math.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_math.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_math.c.i: cmake_force
@@ -643,7 +657,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o   -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.i: cmake_force
@@ -656,7 +670,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o   -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.i: cmake_force
@@ -669,7 +683,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o   -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.i: cmake_force
@@ -683,7 +697,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i: cmake_force
@@ -697,7 +711,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_math.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_math.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_math.c.i: cmake_force
@@ -710,7 +724,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o   -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.i: cmake_force
@@ -724,7 +738,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.i: cmake_force
@@ -737,7 +751,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o   -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.i: cmake_force
@@ -751,7 +765,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.i: cmake_force
@@ -765,7 +779,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building CXX object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building CXX object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o"
 	/opt/homebrew/bin/arm-none-eabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.i: cmake_force
@@ -779,7 +793,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.i: cmake_force
@@ -793,7 +807,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_printf/printf.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_printf/printf.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_printf/printf.c.i: cmake_force
@@ -806,7 +820,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building ASM object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o   -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.i: cmake_force
@@ -820,7 +834,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.i: cmake_force
@@ -834,7 +848,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.i: cmake_force
@@ -848,7 +862,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.i: cmake_force
@@ -862,7 +876,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.i: cmake_force
@@ -876,7 +890,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.i: cmake_force
@@ -890,7 +904,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_61) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.i: cmake_force
@@ -904,7 +918,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_flash/flash.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_61) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_62) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_flash/flash.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.i: cmake_force
@@ -918,7 +932,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_62) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_63) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.i: cmake_force
@@ -932,7 +946,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hard
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_63) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_64) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i: cmake_force
@@ -946,7 +960,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/por
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_64) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_65) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i: cmake_force
@@ -960,7 +974,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/por
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_65) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_66) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i: cmake_force
@@ -974,7 +988,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/dev
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_66) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_67) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i: cmake_force
@@ -988,7 +1002,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/dev
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_67) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_68) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i: cmake_force
@@ -1002,7 +1016,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/cla
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_68) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_69) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i: cmake_force
@@ -1016,7 +1030,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/cla
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_69) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_70) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i: cmake_force
@@ -1030,7 +1044,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/cla
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_70) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_71) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i: cmake_force
@@ -1044,7 +1058,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/cla
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_71) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_72) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i: cmake_force
@@ -1058,7 +1072,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/cla
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_72) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_73) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i: cmake_force
@@ -1072,7 +1086,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/cla
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_73) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_74) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i: cmake_force
@@ -1086,7 +1100,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/cla
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_74) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_75) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i: cmake_force
@@ -1100,7 +1114,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/cla
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_75) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_76) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i: cmake_force
@@ -1114,7 +1128,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/cla
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_76) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_77) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i: cmake_force
@@ -1128,7 +1142,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/cla
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_77) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_78) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i: cmake_force
@@ -1142,7 +1156,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/cla
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_78) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_79) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i: cmake_force
@@ -1156,7 +1170,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/cla
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/tusb.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/tusb.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/tusb.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/tusb.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_79) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/tusb.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_80) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/tusb.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/tusb.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/tusb.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/tusb.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/tusb.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/tusb.c.i: cmake_force
@@ -1170,7 +1184,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/tus
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o: /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_80) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_81) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o -c /Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i: cmake_force
@@ -1184,7 +1198,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/lib/tinyusb/src/com
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o: CMakeFiles/cap_worksheet2.dir/flags.make
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o: CMakeFiles/cap_worksheet2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_81) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_82) "Building C object CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o"
 	/opt/homebrew/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o -MF CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o.d -o CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o -c /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c
 
 CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i: cmake_force
@@ -1198,6 +1212,7 @@ CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico
 # Object files for target cap_worksheet2
 cap_worksheet2_OBJECTS = \
 "CMakeFiles/cap_worksheet2.dir/protocol.c.o" \
+"CMakeFiles/cap_worksheet2.dir/main.c.o" \
 "CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o" \
 "CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o" \
 "CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2040/pico_platform/platform.c.o" \
@@ -1283,6 +1298,7 @@ cap_worksheet2_OBJECTS = \
 cap_worksheet2_EXTERNAL_OBJECTS =
 
 cap_worksheet2.elf: CMakeFiles/cap_worksheet2.dir/protocol.c.o
+cap_worksheet2.elf: CMakeFiles/cap_worksheet2.dir/main.c.o
 cap_worksheet2.elf: CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o
 cap_worksheet2.elf: CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
 cap_worksheet2.elf: CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2040/pico_platform/platform.c.o
@@ -1367,7 +1383,7 @@ cap_worksheet2.elf: CMakeFiles/cap_worksheet2.dir/build.make
 cap_worksheet2.elf: pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/bs2_default_padded_checksummed.S.o
 cap_worksheet2.elf: /Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_crt0/rp2040/memmap_default.ld
 cap_worksheet2.elf: CMakeFiles/cap_worksheet2.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_82) "Linking CXX executable cap_worksheet2.elf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/omarhalasa/Pico/cap_worksheet2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_83) "Linking CXX executable cap_worksheet2.elf"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/cap_worksheet2.dir/link.txt --verbose=$(VERBOSE)
 	/opt/homebrew/bin/arm-none-eabi-objdump -h /Users/omarhalasa/Pico/cap_worksheet2/build/cap_worksheet2.elf > cap_worksheet2.dis
 	/opt/homebrew/bin/arm-none-eabi-objdump -d /Users/omarhalasa/Pico/cap_worksheet2/build/cap_worksheet2.elf >> cap_worksheet2.dis

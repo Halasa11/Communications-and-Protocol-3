@@ -216,6 +216,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c" "CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.o" "gcc" "CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.o.d"
   "/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c" "CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o" "gcc" "CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o.d"
   "/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c" "CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o" "gcc" "CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o.d"
+  "/Users/omarhalasa/Pico/cap_worksheet2/main.c" "CMakeFiles/cap_worksheet2.dir/main.c.o" "gcc" "CMakeFiles/cap_worksheet2.dir/main.c.o.d"
   "/Users/omarhalasa/Pico/cap_worksheet2/protocol.c" "CMakeFiles/cap_worksheet2.dir/protocol.c.o" "gcc" "CMakeFiles/cap_worksheet2.dir/protocol.c.o.d"
   "/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp" "CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o" "gcc" "CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o.d"
   )

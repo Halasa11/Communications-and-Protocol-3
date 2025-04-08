@@ -148,6 +148,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o.d"
   "CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o"
   "CMakeFiles/cap_worksheet2.dir/Users/omarhalasa/Pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o.d"
+  "CMakeFiles/cap_worksheet2.dir/main.c.o"
+  "CMakeFiles/cap_worksheet2.dir/main.c.o.d"
   "CMakeFiles/cap_worksheet2.dir/protocol.c.o"
   "CMakeFiles/cap_worksheet2.dir/protocol.c.o.d"
   "cap_worksheet2.elf"

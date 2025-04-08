@@ -12,6 +12,7 @@ pico_sdk_init()
 
 add_executable(cap_worksheet2
     protocol.c
+    main.c
 )
 
 pico_enable_stdio_usb(cap_worksheet2 1)
