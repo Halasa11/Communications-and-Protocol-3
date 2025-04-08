@@ -105,8 +105,8 @@ class CustomProtocol:
             return None, None
         
         # Debug: print full raw packet
-        # raw_packet = bytes([self.START_BYTE]) + bytes([total_length]) + bytes([msg_type]) + bytes([payload_length]) + payload + bytes([checksum]) + bytes([end])
-        # print(f"Full raw packet: {raw_packet.hex()}") # Print the full packet in hex
+        raw_packet = bytes([self.START_BYTE]) + bytes([total_length]) + bytes([msg_type]) + bytes([payload_length]) + payload + bytes([checksum]) + bytes([end])
+        print(f"Full raw packet: {raw_packet.hex()}") # Print the full packet in hex
         
         return msg_type, payload # Return type and payload on success
 

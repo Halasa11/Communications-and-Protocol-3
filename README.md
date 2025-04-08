@@ -715,7 +715,7 @@ Byte 2: 0x65 (e) → checksum = 73 + 101 = 174
 Byte 3: 0x6C (l) → checksum = 174 + 108 = 282 % 256 = 26
 Byte 3: 0x6C (l) → checksum = 26 + 108 = 134
 Byte 5: 0x6F (o) → checksum = 134 + 111 = 245 (0xF5)
-Final checksum = 0xF5, which is checked in the code. If the calculated and the received checksum are equal then this confirms the packet sent and the packet recieved is the same and nothing got corrupted durring the sending or recieving. And that confirms that the full raw packet is `aa0648656c6cf5bb`, which matches the debug output in the Python terminal, confirming the packet structure and checksum integrity.
+Final checksum = 0xF5, which is checked in the code. If the calculated and the received checksum are equal then this confirms the packet sent and the packet recieved is the same and nothing got corrupted durring the sending or recieving. And that confirms that the full raw packet is `aa06010548656c6c6ff5bb`, which matches the debug output in the Python terminal, confirming the packet structure and checksum integrity.
 
 After running the bidirectional communication protocol between the Raspberry Pi Pico and the PC, the following behaviors were observed:
 
